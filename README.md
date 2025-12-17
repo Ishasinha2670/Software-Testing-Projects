@@ -1,32 +1,38 @@
 # Software Testing Projects – Manual Testing
 
 ## Overview
-This repository contains a manual software testing project created to
-demonstrate practical understanding of software testing concepts.
+This repository contains manual software testing work created to demonstrate
+practical testing skills on real-world web applications.
 
-The project focuses on testing a real-world web application using
-black box testing techniques, without access to source code.
+The focus of these projects is to understand application behavior from an
+end-user perspective and validate functionality using black box testing
+techniques, without access to source code.
 
-## Project Included
+## Projects Covered
 - OrangeHRM – Change Password Functionality
+- Bambea Website – Manual Testing
 
-## Application Under Test
-- Application Name: OrangeHRM
+## Applications Under Test
+### 1. OrangeHRM
 - Module Tested: Change Password
 - Testing Approach: Manual Testing (Black Box)
 
-## Objective
-To verify that the Change Password functionality works correctly for
-valid inputs and properly handles invalid and boundary scenarios.
+### 2. Bambea Website
+- Application Type: Static Web Application
+- Testing Focus: UI, functionality, usability, and responsiveness
 
 ## Testing Types Performed
+- Manual Testing
+- Black Box Testing
 - Functional Testing
 - Negative Testing
 - Boundary Value Testing
-- Regression Testing
+- Usability Testing
+- Compatibility Testing
 
 ## Test Artifacts
 - Test_Cases_Change_Password.xlsx
+- Test_Cases_Bambea_Website.xlsx
 
 ## Tools Used
 - MS Excel
@@ -34,10 +40,12 @@ valid inputs and properly handles invalid and boundary scenarios.
 - GitHub
 
 ## Key Learnings
-- Understanding application behavior from an end-user perspective
-- Designing effective test cases without access to source code
-- Validating functionality through structured test scenarios
-- Maintaining organized test documentation
+- Designing detailed manual test cases based on application flow
+- Validating functionality without access to backend or code
+- Improving attention to UI, usability, and edge-case scenarios
+- Maintaining structured and readable test documentation
+- Managing testing artifacts using GitHub
 
 ## Project Status
 Completed
+
